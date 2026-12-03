@@ -28,10 +28,9 @@ Em 2025 e 2026 atuei na Fator3, em uma plataforma de social selling com IA para 
 
 ---
 
-### Projetos
-
 | Projeto | O que é | Tecnologias |
 | --- | --- | --- |
+| [Firm Soluções Contábeis](https://firmsolucoes.com.br) | Site institucional e landing page com tema claro/escuro e integração com WhatsApp | React, TypeScript, Tailwind CSS |
 | [Sistema Astro](https://github.com/MayronnGomes/Astro-FrontEnd) ([API](https://github.com/MayronnGomes/Astro-BackEnd)) | Gestão de ações e atividades de extensão da UFC Campus Russas | Next.js, Node.js, MySQL |
 | [Jade](https://github.com/MayronnGomes/System-Jade) | Site de venda de joias com cadastro, carrinho e pedido | Node.js, Express, MySQL, Docker |
 | [USINN Modeler](https://usinnmodeler.vercel.app/) | Plataforma para criar diagramas de navegação e interação, desenvolvida no LUDI (UFC) | React, Node.js |

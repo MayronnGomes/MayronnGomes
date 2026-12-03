@@ -1,122 +1,67 @@
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=seu-usuario&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,19,24&height=180&section=header&text=Mayronn%20Gomes%20Viana&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack&descSize=20&descAlignY=60" alt="Mayronn Gomes Viana, Desenvolvedor Full Stack" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FACC15&center=true&vCenter=true&width=640&lines=Node.js+%C2%B7+TypeScript+%C2%B7+React;APIs%2C+filas+e+integra%C3%A7%C3%B5es;Cloud+%C2%B7+AWS+%C2%B7+Terraform" alt="Node.js, TypeScript, React, APIs, filas, integrações, AWS e Terraform" />
+
+<a href="https://www.linkedin.com/in/mayronn-gomes-viana/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:cttmayronn@gmail.com"><img src="https://img.shields.io/badge/E--mail-333?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<a href="https://t.me/dev_mayronn"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+
+</div>
+
+---
+
+### Sobre mim
+
+Sou desenvolvedor full stack, formado em Ciência da Computação pela UFC (Summa Cum Laude). Trabalho principalmente com Node.js, TypeScript e React, cuidando tanto da interface quanto do que acontece por trás: APIs, filas, integrações e infraestrutura na nuvem.
+
+Em 2025 e 2026 atuei na Fator3, em uma plataforma de social selling com IA para o LinkedIn (Engagia) e em um produto de relatórios e analytics para gestores de tráfego. Boa parte desse trabalho foi em repositórios privados, então não aparece nos repositórios públicos por aqui.
+
+---
+
+### Tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,ts,js,react,nextjs,vue,tailwind,express,postgres,redis,prisma,aws,terraform,docker,githubactions,git,python,c&theme=dark" alt="Tecnologias" />
 </p>
 
-<h1 align="center">Welcome to My GitHub Profile!</h1>
-<h3 align="center">I'm Mayronn, a Fullstack Developer</h3>
+---
 
-<div align="center">
-  <a href="http://linkedin.com/in/mayronn-gomes-viana-039293302" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href="mailto:cttmayronn@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href = "https://t.me/dev_mayronn"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" target="_blank"></a>
-</div>
+### Projetos
+
+| Projeto | O que é | Tecnologias |
+| --- | --- | --- |
+| [Sistema Astro](https://github.com/MayronnGomes/Astro-FrontEnd) ([API](https://github.com/MayronnGomes/Astro-BackEnd)) | Gestão de ações e atividades de extensão da UFC Campus Russas | Next.js, Node.js, MySQL |
+| [Jade](https://github.com/MayronnGomes/System-Jade) | Site de venda de joias com cadastro, carrinho e pedido | Node.js, Express, MySQL, Docker |
+| [USINN Modeler](https://usinnmodeler.vercel.app/) | Plataforma para criar diagramas de navegação e interação, desenvolvida no LUDI (UFC) | React, Node.js |
+| [Soccer Fingers](https://github.com/MayronnGomes/Soccer-Fingers-3D) ([2D](https://github.com/MayronnGomes/Soccer-Fingers-2D)) | Jogo de futebol em 2D e 3D desenvolvido com foco em computação gráfica | Python, OpenGL |
 
 ---
 
-### 👋 About Me
-I'm a Fullstack Developer with experience in developing, deploying, and maintaining web systems. I have worked on academic and research projects like **Usinn Modeler** and **Sistema Astro**, using Node.js, React, and modern development practices such as Git, CI/CD, and RESTful APIs. I enjoy collaborating in agile teams, improving processes, and creating solutions that deliver security, agility, and efficiency.
+### Atividade
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MayronnGomes/MayronnGomes/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MayronnGomes/MayronnGomes/output/github-snake.svg" />
+  <img alt="Gráfico de contribuições com uma cobrinha" src="https://raw.githubusercontent.com/MayronnGomes/MayronnGomes/output/github-snake.svg" />
+</picture>
 
 ---
 
-### 💡 Projects & Experience
+### Trajetória
 
-- [**Usinn Modeler**](https://usinnmodeler.vercel.app/) – Developed at **LUDI Lab**, enabling the creation of **navigation and interaction diagrams using USINN notation**.
-- [**Sistema Astro – Frontend**](https://github.com/MayronnGomes/Astro-FrontEnd) / [**Backend**](https://github.com/MayronnGomes/Astro-BackEnd) – Academic project for managing extension activities at UFC Campus Russas. Fullstack modular architecture with documentation and task organization.  
-- [**DevJobsJunior**](https://github.com/MayronnGomes/dev-jobs-junior-frontend) – Website for advertising junior web developer job openings using web scraping.
-
----
-
-### 🔧 Skills & Tools
-
-**Front-End:** HTML5, CSS3, JavaScript, React.js, Next.js, Vue.js  
-**Back-End:** Node.js, RESTful APIs  
-**Databases:** MySQL, PostgreSQL  
-**DevOps & Tools:** Git, Docker, CI/CD, versioning, deployment  
-**Languages:** JavaScript, Python, C, TypeScript  
-**Methodologies:** Scrum, Kanban, Pair Programming  
-**Collaboration Tools:** Google Docs, Microsoft 365, Slack, Zoom, Discord  
-
-<div align="center">
-  <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/></a>
-  <a href="https://www.cprogramming.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40"/></a>
-  <a href="https://www.w3.org/html/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/></a>
-  <a href="https://www.w3schools.com/css/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40"/></a>
-  <a href="https://www.javascript.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/></a>
-  <a href="https://reactjs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40"/></a>
-  <a href="https://vuejs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" width="40"/></a>
-<a href="https://nextjs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original-wordmark.svg" width="40"/></a>
-  <a href="https://nodejs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40"/></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40"/></a>
-  <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40"/></a>
-  <a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40"/></a>
-  <a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/></a>
-  <a href="https://docker.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40"/></a>
-  <a href="https://www.figma.com/"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40"/></a>
-</div>
+- **2017 a 2020:** Ensino técnico em Eletrotécnica.
+- **2021 a 2024:** Bacharelado em Ciência da Computação, UFC Campus Russas (Summa Cum Laude).
+- **2024 a 2025:** Desenvolvedor full stack no LUDI (UFC), projeto USINN.
+- **2025 a 2026:** Desenvolvedor full stack (prestação de serviços) na Fator3.
 
 ---
 
-### 🎓 Education
-**BSc in Computer Science** – Summa Cum Laude  
-Universidade Federal do Ceará – Campus Russas (2020–2024)
+### Curiosidades
+
+Sou apaixonado por jogos e computação gráfica — foi daí que nasceu o **Soccer Fingers**, implementado do zero em Python com OpenGL. Antes de migrar para a área de software, fiz formação técnica em Eletrotécnica.
 
 ---
 
-<!--START_SECTION:waka-->
-**🐱 My GitHub Data** 
-
-> 📦 64.4 kB Used in GitHub's Storage 
- > 
-> 🏆 0 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 10 Public Repositories 
- > 
-> 🔑 4 Private Repositories 
- > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                645 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 % 
-🌆 Daytime                5075 commits        ████████████████░░░░░░░░░   62.07 % 
-🌃 Evening                2275 commits        ███████░░░░░░░░░░░░░░░░░░   27.83 % 
-🌙 Night                  181 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.21 % 
-```
-📅 **I'm Most Productive on Tuesday** 
-
-```text
-Monday                   1311 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
-Tuesday                  1622 commits        █████░░░░░░░░░░░░░░░░░░░░   19.84 % 
-Wednesday                1162 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
-Thursday                 1558 commits        █████░░░░░░░░░░░░░░░░░░░░   19.06 % 
-Friday                   1217 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.89 % 
-Saturday                 806 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.86 % 
-Sunday                   500 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-TypeScript               1 hr 31 mins        █████████████████████░░░░   84.34 % 
-Prisma                   11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.63 % 
-Vue.js                   5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
-```
-
-**I Mostly Code in JavaScript** 
-
-```text
-JavaScript               8 repos             █████████░░░░░░░░░░░░░░░░   36.36 % 
-Python                   7 repos             ████████░░░░░░░░░░░░░░░░░   31.82 % 
-TypeScript               3 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.64 % 
-C                        3 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.64 % 
-Vue                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
-```
-
-
-
-
- Last Updated on 07/01/2026 19:25:11 UTC
-<!--END_SECTION:waka-->
+<p align="center">Obrigado por passar por aqui!</p>
